@@ -6,6 +6,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
+### Changed
+- 对照公测期现状清理：index.md 战略定位改四条业务线、发展策略改产品制与标准化交付单元、当前重点改公测运营、未来方向改市场验证；qtclass 近期交付与 product/studio 定位/退场清单对齐工作台四屏（B/G 只读投影回归）
+
+### Removed
+- qtconsult/project/self.md（自我客户）：验证自己已不需要，公测期主场是市场验证
+
 ### Added
 - qtclass/product/auth-pay.md：量潮课堂接入账号与支付系统设计（qtcloud-auth JWT 校验、qtcloud-pay 钱包与订单代理、分阶段落地），自 `~/下载` 迁入并按格式标准整理；product/index.md 加入口链接
 - qtclass/product/：产品路线图按 scope 分篇——site/studio/lite/provider/cli 各一篇，index 收为总览与共同原则（规则不写入代码、数据结构先行）
