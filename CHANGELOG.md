@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
+### Added
+- `qtdata/product/lite.md`、`qtcloud/product/lite.md`、`qtconsult/product/lite.md`：三产品 lite 路线图初版——数据配方与代算、云库存、咨询最佳实践包与两个待决问题（源自生产实习群 11-30 介绍）
+- `qtclass/product/lite.md` 增「内容与课程」：提示词清单异常分支细化、生产实习标准化上架
+
 ### Changed
 - 对照公测期现状清理：index.md 战略定位改四条业务线、发展策略改产品制与标准化交付单元、当前重点改公测运营、未来方向改市场验证；qtclass 近期交付与 product/studio 定位/退场清单对齐工作台四屏（B/G 只读投影回归）
 

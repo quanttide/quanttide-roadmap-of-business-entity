@@ -9,6 +9,7 @@
 ```
 qtconsult/
 ├── project/       # 项目——按项目组织的路径与验收
+├── product/       # 产品线路线图（lite 等）
 └── README.md      # 本文件
 ```
 
