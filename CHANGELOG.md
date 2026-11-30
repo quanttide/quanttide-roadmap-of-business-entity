@@ -7,6 +7,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 ## [Unreleased]
 
 ### Added
+- `qtdata/product.md` → `qtdata/product/index.md`：归齐 product/ 结构，消除文件与目录同名并存
 - `qtdata/product/lite.md`、`qtcloud/product/lite.md`、`qtconsult/product/lite.md`：三产品 lite 路线图初版——数据配方与代算、云库存、咨询最佳实践包与两个待决问题（源自生产实习群 11-30 介绍）
 - `qtclass/product/lite.md` 增「内容与课程」：提示词清单异常分支细化、生产实习标准化上架
 
