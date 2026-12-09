@@ -16,6 +16,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ### Removed
 - qtconsult/project/self.md（自我客户）：验证自己已不需要，公测期主场是市场验证
+- qtclass/product/site.md：口径停在 v0.1.2，与 site 实况（首页上线、课程页与训练营详情下线、价格页并入课堂）脱节，整篇删除；仍开放的两件——价目源同步与价格口径——移交 site 包 ROADMAP 承接
 
 ### Added
 - qtclass/product/auth-pay.md：量潮课堂接入账号与支付系统设计（qtcloud-auth JWT 校验、qtcloud-pay 钱包与订单代理、分阶段落地），自 `~/下载` 迁入并按格式标准整理；product/index.md 加入口链接
