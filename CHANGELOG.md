@@ -13,10 +13,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ### Changed
 - 对照公测期现状清理：index.md 战略定位改四条业务线、发展策略改产品制与标准化交付单元、当前重点改公测运营、未来方向改市场验证；qtclass 近期交付与 product/studio 定位/退场清单对齐工作台四屏（B/G 只读投影回归）
+- qtclass/product/cli.md：口径修正——「无命令、无依赖」已不成立（已立 skills 框架，首个 skill qtclass-crowd-task-clarify，clap 依赖），产品规划不变；篇幅小且 cli 包无 ROADMAP，就地保留
 
 ### Removed
 - qtconsult/project/self.md（自我客户）：验证自己已不需要，公测期主场是市场验证
 - qtclass/product/site.md：口径停在 v0.1.2，与 site 实况（首页上线、课程页与训练营详情下线、价格页并入课堂）脱节，整篇删除；仍开放的两件——价目源同步与价格口径——移交 site 包 ROADMAP 承接
+- qtclass/product/studio.md、lite.md、provider.md：三篇路线图部分已由 qtclass 各包 ROADMAP 承接（studio 四屏与创作空间定位、lite 内容与课程两条与部署口径、provider 账号支付 Phase 0-5）；provider 的设计全文迁入 provider 包 dev-guide 存档 `auth-pay.md`，原「现状盘点」段基于重写前的聚合架构，作废不迁
 
 ### Added
 - qtclass/product/auth-pay.md：量潮课堂接入账号与支付系统设计（qtcloud-auth JWT 校验、qtcloud-pay 钱包与订单代理、分阶段落地），自 `~/下载` 迁入并按格式标准整理；product/index.md 加入口链接
