@@ -13,6 +13,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ### Changed
 - 对照公测期现状清理：index.md 战略定位改四条业务线、发展策略改产品制与标准化交付单元、当前重点改公测运营、未来方向改市场验证；qtclass 近期交付与 product/studio 定位/退场清单对齐工作台四屏（B/G 只读投影回归）
+- qtclass/index.md：正文清空，只留标题（近期交付停在 11-27、四端变化未进，用户裁决清空）
 - qtclass/product/cli.md：口径修正——「无命令、无依赖」已不成立（已立 skills 框架，首个 skill qtclass-crowd-task-clarify，clap 依赖），产品规划不变
 
 ### Removed
